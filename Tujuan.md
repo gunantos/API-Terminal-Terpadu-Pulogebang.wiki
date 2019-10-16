@@ -1,3 +1,4 @@
+------------
 
 ##### /tujuan
 
@@ -5,10 +6,9 @@
 
 *Method: **GET***
 
-*Security : **Basic***
+*Security : **KEY***
 
-*Description* : GET API KEY Production, Api Key Development
-
+*Description* : Get list tujuan
 **Parameter**
 
 | Parameter  | Required  |Notes   |
