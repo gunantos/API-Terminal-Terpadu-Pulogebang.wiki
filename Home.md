@@ -15,6 +15,7 @@ https://documenter.getpostman.com/view/3787169/SVtYT7Xv
 |  /authentication |BASIC | :heavy_check_mark:  |:x:  |:x: |:x:   |:x: |
 |  /boarding |KEY | :heavy_check_mark:  |:heavy_check_mark:   |:heavy_check_mark:   |:heavy_check_mark:   |:heavy_check_mark:  |
 |  /tujuan |KEY | :heavy_check_mark:   |:x:  |:x:  |:x:   |:x: |
+|  /po|KEY | :heavy_check_mark:   |:x:  |:x:  |:x:   |:x: |
 |   |   |   |   |   | | ||
 
 ------------
