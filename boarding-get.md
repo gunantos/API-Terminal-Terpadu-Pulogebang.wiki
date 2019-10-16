@@ -1,4 +1,3 @@
-##### /BOARDING {GET, POST, PUT, DELETE}https://github.com/andtho89/API-Terminal-Terpadu-Pulogebang/wiki/_new
 - **GET**
 *URL : **/boarding*** 
 
