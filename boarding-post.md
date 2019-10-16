@@ -1,17 +1,21 @@
-- **PUT**
+
+
+- **POST**
 *URL : **/boarding*** 
 
 *Security : **KEY***
 
-*Description* : Edit boarding
+*Description* :  POST new boarding
 
 **Parameter**
 
 | Parameter  | Required  |Notes   |
 | ------------ | ------------ | ------------ |
-| po_id  |√   |  id po   |
+| po_id  |√   |  id po get **api /po**  |
 | ticket_id  |√   |  id ticket  |
-| destination_id  |  x  | destination id get from **api /tujuan** |
-| date_of_departure  |  x   |  date of departure  |
-| time_of_departure  | x  | time of departure  |
+| destination_id  | √   | destination id get from **api /tujuan** |
+| date_of_departure  | √   |  date of departure  |
+| time_of_departure  | √   | time of departure  |
 |   |   |   | |
+
+------------
